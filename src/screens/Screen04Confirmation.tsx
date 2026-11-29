@@ -27,7 +27,7 @@ export default function Screen04Confirmation({ selectedDrink, selectedAmbience, 
             It's a date. Well, technically, it's dinner. Let's not get ahead of ourselves. 😉
           </h1>
           <p className="text-base" style={{ color: 'var(--color-muted)' }}>
-            Your Saturday evening is officially planned.
+            Your Friday evening is officially planned.
           </p>
           <div className="divider w-24 mx-auto mt-4" />
         </div>
@@ -36,13 +36,13 @@ export default function Screen04Confirmation({ selectedDrink, selectedAmbience, 
         <div className="card p-6 mb-6">
           <div className="flex items-center gap-2 mb-5">
             <div className="divider flex-1" />
-            <span className="section-label px-2">Mandira's Saturday Plan</span>
+            <span className="section-label px-2">Mandira's Friday Plan</span>
             <div className="divider flex-1" />
           </div>
 
           <div className="text-center mb-5">
             <span className="text-sm font-medium px-4 py-2 rounded-full" style={{ background: 'var(--color-gold-light)', color: 'var(--color-brown)' }}>
-              Saturday, 28 November 2026
+              Friday, 4 December 2026
             </span>
           </div>
 
@@ -118,7 +118,7 @@ export default function Screen04Confirmation({ selectedDrink, selectedAmbience, 
         {/* Footer */}
         <div className="text-center">
           <p className="font-playfair text-xl" style={{ color: 'var(--color-gold)' }}>
-            See you Saturday, Mandira! 🌹
+            See you Friday, Mandira! 🌹
           </p>
           <p className="text-xs mt-2" style={{ color: 'var(--color-muted)' }}>
             Handcrafted with 💛 by Saurabh

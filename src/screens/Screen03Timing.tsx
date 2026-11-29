@@ -96,12 +96,12 @@ export default function Screen03Timing({
         <div className="card p-6 mb-5">
           <div className="flex items-center gap-2 mb-4">
             <div className="divider flex-1" />
-            <span className="section-label px-2">Your Saturday Plan</span>
+            <span className="section-label px-2">Your Friday Plan</span>
             <div className="divider flex-1" />
           </div>
 
           <p className="text-center text-sm font-medium mb-5" style={{ color: 'var(--color-gold)' }}>
-            Saturday, 28 November 2026
+            Friday, 4 December 2026
           </p>
 
           <div className="space-y-4">

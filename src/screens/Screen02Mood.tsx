@@ -68,7 +68,7 @@ export default function Screen02Mood({ selectedDrink, selectedAmbience, selected
           <h1 className="font-playfair text-3xl md:text-4xl font-medium mt-3 mb-2" style={{ color: 'var(--color-text)' }}>
             Let's set the mood, Mandira.
           </h1>
-          <p style={{ color: 'var(--color-muted)' }}>How are we feeling about Saturday evening?</p>
+          <p style={{ color: 'var(--color-muted)' }}>How are we feeling about Friday evening?</p>
           <div className="divider w-24 mx-auto mt-4" />
         </div>
 
@@ -129,7 +129,7 @@ export default function Screen02Mood({ selectedDrink, selectedAmbience, selected
                 className={`option-card text-center ${drink === d ? 'selected' : ''}`}
               >
                 <div className="text-2xl mb-1">
-                  {d === 'Beer' ? '🍺' : d === 'Vodka' ? '🥃' : d === 'Gin' ? '🍸' : d === 'Rum' ? '🥃' : '🍹'}
+                  {d === 'Beer' ? '🍺' : d === 'Vodka' ? '🥃' : d === 'Gin' ? '🍸' : d === 'Rum' ? '🥃' : d === 'Whisky' ? '🥃' : '🍹'}
                 </div>
                 <div className="text-sm font-medium" style={{ color: drink === d ? 'var(--color-brown)' : 'var(--color-text)' }}>
                   {d}

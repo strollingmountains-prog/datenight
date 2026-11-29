@@ -1,6 +1,6 @@
 export type InvitationStatus = 'accepted' | 'declined' | 'pending'
 
-export type DrinkOption = 'Beer' | 'Vodka' | 'Gin' | 'Rum' | 'Cocktails'
+export type DrinkOption = 'Beer' | 'Vodka' | 'Gin' | 'Rum' | 'Whisky' | 'Cocktails'
 
 export type AmbienceOption = 'Candlelight' | 'Warm Dim Lights'
 
@@ -40,7 +40,7 @@ export interface DinnerResponse {
 
 export const FOOD_MENU_OPTIONS = ['Chicken Curry', 'Chicken Kadhai', 'Prawns Butter Garlic', 'Fish Fry']
 
-export const DRINK_OPTIONS: DrinkOption[] = ['Beer', 'Vodka', 'Gin', 'Rum', 'Cocktails']
+export const DRINK_OPTIONS: DrinkOption[] = ['Beer', 'Vodka', 'Gin', 'Rum', 'Whisky', 'Cocktails']
 
 export const AMBIENCE_OPTIONS: AmbienceOption[] = ['Candlelight', 'Warm Dim Lights']
 
