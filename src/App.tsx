@@ -102,7 +102,7 @@ function MainApp() {
       selectedAmbience: state.selectedAmbience,
       selectedMusic: state.selectedMusic,
       arrivalTime: time,
-      guestName: 'Arshi',
+      guestName: 'Mandira Mali',
       selectedFood: state.selectedFood,
       specialRequest: specialRequest || undefined,
     })

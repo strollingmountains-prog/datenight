@@ -34,7 +34,7 @@ export async function createInvitationResponse(
   status: InvitationStatus
 ): Promise<{ error: string | null }> {
   return insertOrUpdate(invitationId, {
-    guest_name: 'Arshi',
+    guest_name: 'Mandira Mali',
     invitation_status: status,
     food_menu: [],
     submitted_at: new Date().toISOString(),
